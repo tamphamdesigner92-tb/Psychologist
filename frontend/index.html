@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bác sĩ Hoa Súng</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="avatar" id="avatar">🌸</div>
+    <div class="header-text">
+      <h1>Bác sĩ Hoa Súng</h1>
+      <p id="status-line">Đang kết nối...</p>
+    </div>
+  </header>
+
+  <div id="safety-banner" class="safety-banner hidden"></div>
+
+  <main id="chat-log" class="chat-log"></main>
+
+  <form id="chat-form" class="chat-form">
+    <input
+      id="chat-input"
+      type="text"
+      autocomplete="off"
+      placeholder="Hãy chia sẻ điều bạn đang nghĩ..."
+      disabled
+    />
+    <button id="send-btn" type="submit" disabled>Gửi</button>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+</html>
